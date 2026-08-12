@@ -1,0 +1,90 @@
+# -----------------------------------
+# React Frontend - PetNest
+# -----------------------------------
+
+
+/PetNest/node_modules/
+/PetNest/build/
+/PetNest/.env
+/PetNest/.env.local
+/PetNest/.env.development.local
+/PetNest/.env.test.local
+/PetNest/.env.production.local
+/PetNest/npm-debug.log*
+/PetNest/yarn-debug.log*
+/PetNest/yarn-error.log*
+/PetNest/.DS_Store
+
+# -----------------------------------
+# Spring Boot Backend - PetAdoption
+# -----------------------------------
+
+# Ignore Spring Boot build and dependencies
+/PetAdoption/target/
+/PetAdoption/.mvn/
+/PetAdoption/out/
+*.war
+*.jar
+
+#folders
+/PetAdoption/videos/
+/PetAdoption/videos_hls/
+
+# Ignore Spring Boot-specific files
+/PetAdoption/src/main/resources/application.properties
+
+
+# IntelliJ IDEA files
+.idea/
+/*.iml
+*.iws
+*.ipr
+
+# VSCode settings
+.vscode/
+
+# Maven specific files
+/PetAdoption/.settings/
+/PetAdoption/.project
+/PetAdoption/.classpath
+/PetAdoption/mvnw
+/PetAdoption/mvnw.cmd
+
+# Ignore test coverage
+coverage/
+
+# Ignore temporary files
+*.swp
+*.swo
+*.tmp
+
+
+
+
+
+
+
+
+/PetAdoption/target/
+/PetAdoption/build/
+/PetAdoption/.idea/
+/PetAdoption/*.iml
+/PetAdoption/*.log
+/PetAdoption/.DS_Store
+
+# Maven and Gradle Wrappers
+/PetAdoption/.mvn/wrapper/maven-wrapper.jar
+/PetAdoption/.gradle/
+/PetAdoption/gradle-app.setting
+!/PetAdoption/gradle/wrapper/gradle-wrapper.jar
+
+
+
+# -----------------------------------
+# OS / Editor Specific (Global)
+/.DS_Store
+*.swp
+*.swo
+*.bak
+*.tmp
+*~
